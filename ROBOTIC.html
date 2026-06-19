@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VEDPAD Robotics Course</title>
+<link rel="icon" type="image/png" href="Favicon.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#06111f;
+color:#fff;
+}
+
+/* HEADER */
+
+header{
+background:#081b29;
+padding:8px 5%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 3px 15px rgba(0,0,0,.4);
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:0px;
+}
+
+.logo img{
+width:170px;
+}
+
+.logo h2{
+font-size:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00d9ff;
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:40px;
+background:
+linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+url('hero.jpg');
+background-size:cover;
+background-position:center;
+}
+
+.hero-content{
+max-width:900px;
+}
+
+.hero-logo{
+width:150px;
+margin-bottom:20px;
+}
+
+.hero h1{
+font-size:95px;
+font-weight:800;
+color:#00d9ff;
+}
+
+.hero h3{
+font-size:40px;
+margin:15px 0;
+}
+
+.hero p{
+font-size:30px;
+line-height:1.8;
+color:#ddd;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 40px;
+background:#ff8c00;
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:600;
+font-size:30px;
+}
+
+.btn:hover{
+background:#ff6b00;
+}
+
+/* SECTION */
+
+.section{ 
+padding:40px 4%;
+}
+
+.title{
+    text-align:center;
+    font-size:65px;
+    color:#ff6b00;
+    margin-bottom:50px;
+    position:relative;
+}
+
+.title::after{
+    content:"";
+    display:block;
+    width:600px;
+    height:6px;
+    margin:15px auto 0;
+    border-radius:10px;
+    background:linear-gradient(90deg,#ffffff,#ffffff);
+    box-shadow:0 0 20px rgba(255,107,0,.7);
+}
+
+/* FEATURES */
+
+.features{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+justify-items:center;
+}
+
+.card{
+width: 280px;
+height: 135px;
+}
+
+.card{
+background:#0b2438;
+padding:20px;
+border-radius:15px;
+text-align:center;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:10px;
+color:#00d9ff;
+font-size: 22PX;
+}
+
+.card p{
+    font-size:20px;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('VEDPAD (2).jpg');
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+/* PROJECTS */
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:35px;
+    justify-items:center;
+}
+
+.project{
+    width:340px;
+    background:#0b2438;
+    border-radius:20px;
+    overflow:hidden;
+    transition:0.4s;
+    box-shadow:0 0 20px rgba(0,217,255,.15);
+}
+
+.project:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px rgba(0,217,255,.5);
+}
+
+.project img{
+    width:100%;
+    height:290px;
+    object-fit:cover;
+}
+
+.project h4{
+    padding:15px;
+    background:linear-gradient(90deg,#00d9ff,#0088ff);
+    color:white;
+    text-align:center;
+    font-size: 25px;
+}
+
+/* WHY */
+
+
+.why-box-big{
+    max-width:1300px;
+    margin:auto;
+    background:#0b2438;
+    padding:40px;
+    border-radius:20px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    box-shadow:0 0 20px rgba(0,217,255,.15);
+}
+
+.why-box-big div{
+    background:#102d46;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    font-size:28px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.why-box-big div:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px rgba(0,217,255,.4);
+}
+
+.why-box:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 25px rgba(0,217,255,.4);
+}
+
+/* REAL WORLD PROJECT TITLE */
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.top-line{
+    width:100%;
+    max-width:1200px;
+    height:14px;
+    margin:0 auto 20px;
+    background:radial-gradient(
+        ellipse at center,
+        rgba(255,255,255,0) 0%,
+        rgba(255,255,255,.15) 20%,
+        rgba(255,255,255,.9) 50%,
+        rgba(255,255,255,.15) 80%,
+        rgba(255,255,255,0) 100%
+    );
+    filter:blur(1px);
+}
+
+.section-title h2{
+    color:#00d9ff;
+    font-size:42px;
+    font-weight:700;
+    letter-spacing:2px;
+    text-shadow:0 0 15px rgba(0,217,255,.6);
+}
+
+/* CONTACT */
+
+.contact{
+background:#081b29;
+text-align:center;
+}
+
+.contact p{
+margin:12px 0;
+font-size:40px;
+}
+
+.contact-number{
+font-size:30px;
+font-weight:bold;
+color:#00d9ff;
+}
+
+
+/* FOOTER */
+
+footer{
+    background:#071b2c;
+    color:white;
+    padding:50px 8% 20px;
+    margin-top:80px;
+    border-top:2px solid rgba(0,217,255,.2);
+}
+
+.footer-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:50px;
+}
+
+.footer-section h3{
+    color:#00d9ff;
+    margin-bottom:20px;
+    font-size:30px;
+}
+
+.footer-section p{
+    color:#ddd;
+    line-height:1.8;
+    font-size: 21px;
+}
+
+.footer-section a{
+    display:block;
+    color:#ddd;
+    text-decoration:none;
+    margin-bottom:12px;
+    transition:.3s;
+}
+
+.footer-section a:hover{
+    color:#00d9ff;
+    padding-left:8px;
+}
+
+.footer-bottom{
+    text-align:center;
+    margin-top:40px;
+    padding-top:20px;
+    border-top:1px solid rgba(255,255,255,.1);
+    color:#aaa;
+    font-size:21px;
+}
+@media(max-width:1024px){
+
+.features{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.projects{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.why-box-big{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+    padding:15px;
+}
+
+.logo{
+    flex-direction:column;
+}
+
+.logo img{
+    width:130px;
+}
+
+.logo h2{
+    font-size:24px;
+}
+
+nav{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+    margin-top:10px;
+}
+
+nav a{
+    margin-left:0;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero h3{
+    font-size:24px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.btn{
+    font-size:22px;
+    padding:12px 30px;
+}
+
+.title{
+    font-size:45px;
+}
+
+.title::after{
+    width:250px;
+}
+
+.features{
+    grid-template-columns:1fr;
+}
+
+.card{
+    width:100%;
+    max-width:320px;
+}
+
+.projects{
+    grid-template-columns:1fr;
+}
+
+.project{
+    width:100%;
+    max-width:350px;
+}
+
+.why-box-big{
+    grid-template-columns:1fr;
+}
+
+.contact p{
+    font-size:22px;
+}
+
+.contact-number{
+    font-size:24px;
+}
+
+.footer-container{
+    grid-template-columns:1fr;
+    text-align:center;
+}
+
+.footer-section h3{
+    font-size:24px;
+}
+
+.footer-section p,
+.footer-section a{
+    font-size:18px;
+}
+
+.footer-bottom{
+    font-size:16px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="VEDPAD Education.png" alt="VEDPAD Education Logo">
+<h2>VEDPAD Education</h2>
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#course">Course</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+
+<div class="hero-content">
+
+<h1>ROBOTICS COURSE</h1>
+
+<h3>Learn • Build • Code • Innovate</h3>
+
+<p>
+Transform your child's creativity into innovation through
+hands-on Robotics, Arduino, Coding, Electronics,
+IoT and AI projects.
+</p>
+
+<br>
+
+<p><strong>Age Group : 7 to 16 Years</strong></p>
+
+<a href="tel:8847788710" class="btn">
+Admissions Open
+</a>
+
+</div>
+
+</section>
+
+<!-- COURSE -->
+
+<section class="section" id="course">
+
+<h2 class="title">What Students Learn</h2>
+
+<div class="features">
+
+<div class="card">
+<h3>🤖 Robotics</h3>
+<p>Build real robots and automation systems.</p>
+</div>
+
+<div class="card">
+<h3>💻 Coding</h3>
+<p>Learn programming fundamentals.</p>
+</div>
+
+<div class="card">
+<h3>⚡ Electronics</h3>
+<p>Work with sensors and circuits.</p>
+</div>
+
+<div class="card">
+<h3>🔌 Arduino</h3>
+<p>Create smart technology projects.</p>
+</div>
+<div></div>
+
+<div class="card">
+<h3>🌐 IoT</h3>
+<p>Internet of Things applications.</p>
+</div>
+
+
+<div class="card">
+<h3>🧠 AI Basics</h3>
+<p>Introduction to Artificial Intelligence.</p>
+</div>
+<div></div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section class="section" id="projects">
+
+<h2 class="title">Real World Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<img src="RC Bluetooth.png">
+<h4>Bluetooth Controlled RC Car</h4>
+</div>
+
+<div class="project">
+<img src="Smart Parking System.png">
+<h4>Smart Parking Management System</h4>
+</div>
+
+<div class="project">
+<img src="Automatic Touchless Dustbin.png">
+<h4>Automatic Smart Dustbin</h4>
+</div>
+
+<div class="project">
+<img src="Temprature and Humidity .png">
+<h4>Temperature & Humidity Monitor</h4>
+</div>
+
+<div class="project">
+<img src="Blind Stick Control.png">
+<h4>Advanced Blind Guidance Stick</h4>
+</div>
+
+<div class="project">
+<img src="Obstacle Avoidance Robot.png">
+<h4>Obstacle Avoiding Robot</h4>
+</div>
+
+</div>
+
+</section>
+
+<!-- WHY -->
+
+<section class="section">
+
+<h2 class="title">Why Choose VEDPAD Education?</h2>
+
+<div class="why">
+
+<div class="why-box-big">
+
+<div>✔ Practical Learning</div>
+<div>✔ Real World Projects</div>
+<div>✔ Future Ready Skills</div>
+
+<div>✔ Coding + Robotics + AI</div>
+<div>✔ Expert Trainers</div>
+<div>✔ Hands-on Experience</div>
+
+</div>
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="section contact" id="contact">
+
+<h2 class="title">Admissions Open</h2>
+
+<p><strong>VEDPAD Education</strong></p>
+
+<p>
+📍 Sky Tower, C.T. Bora College Road, Shirur
+</p>
+
+<p class="contact-number">
+📞 8847788710
+</p>
+
+<p class="contact-number">
+📞 9960978710
+</p>
+
+<a href="tel:8847788710" class="btn">
+Call Now
+</a>
+
+</section>
+
+<footer>
+    <div class="footer-container">
+
+        <div class="footer-section">
+            <h3>VEDPAD Education</h3>
+            <p>Learn • Build • Code • Innovate</p>
+            <p>Empowering young minds through Robotics, Coding, Electronics, IoT and AI.</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#course">Course</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-section">
+            <h3>Contact Us</h3>
+            <p>📍 Sky Tower, C.T. Bora College Road, Shirur</p>
+            <p>📞 8847788710</p>
+            <p>📞 9960978710</p>
+            <p>📧 info.vedpad@gmail.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 VEDPAD Education. All Rights Reserved.<br>
+        Designed & Developed by VEDPAD Education
+    </div>
+</footer>
+
+</body>
+</html>
